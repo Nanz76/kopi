@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORE COFFEE</title>
+    <style>
+      body {
+        margin: 0;
+        
+      }
+
+      .utama {
+        height: 100dvh;
+        width: 100dvw;
+        background-color: cornsilk;
+        flex-direction: column;
+      }
+
+      nav {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .logo {
+        padding: 30px;
+      }
+
+      a {
+        text-decoration: none;
+        color: rgb(1, 87, 1);
+
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      main {
+        flex: 10;
+        display: flex;
+        flex-direction: column;
+      }
+      main > section {
+        flex: 1;
+      }
+      .pos1 {
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: row;
+      }
+
+      .pos1 > section {
+        flex: 1;
+      }
+      .pos1 > .gambar {
+        flex: 1;
+        background-image: url("img/gambar1.webp");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-color: transparent;
+        transition: background-color 2s;
+        animation: animasigambar alternate infinite 1s;
+
+      }
+
+      .pos1 > .gambar:hover {
+        flex: 1;
+        background-image: url("img/gambar1.webp");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-color: green;
+      }
+
+      .pos1 > .judul {
+        padding: 5dvw;
+      }
+
+      .pos1 > .judul > h1 {
+        
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        font-size: 30px;
+        color: rgb(1, 87, 1);
+        transition: font-size 2s;
+      }
+      .pos1 > .judul > h1:hover {
+        font-size: 50px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-weight: bold;
+        color: rgb(1, 87, 1);
+      }
+      .pos1 > .judul > p {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 2rem;
+        transition: font-weight 0,7s;
+      }
+      .pos1 > .judul > p:hover {
+        font-weight: bold;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 2rem;
+      }
+
+      footer {
+        flex: 2;
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: row;
+      }
+      footer > section {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      button {
+        background-color: red;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: white;
+        font-weight: bold;
+        border-radius: 10px;
+        font-size: 30px;
+        width: 400px;
+        height: 100px;
+        transition: width 2s,height 2s,background-color 2s;
+        
+      }
+
+      button:hover {
+        background-color: rgb(1, 87, 1);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: white;
+        font-weight: bold;
+        border-radius: 10px;
+        font-size: 30px;
+        border-color: transparent;
+        width: 600px;
+        height: 200px;
+        animation: animasitombol alternate infinite 5ms,animasiproduk alternate infinite 1ms;
+        
+      }
+
+      .promo {
+        font-size: 40px;
+        font-weight: bold;
+        color: red;
+      }
+      .harga {
+        font-size: 40px;
+        font-weight: bold;
+        color: hitam;
+      }
+
+      .produk{
+        font-size: 40px;
+        font-weight: bold;
+        color: red;
+        animation: animasiproduk alternate infinite 1s;
+      }
+      
+@keyframes animasiproduk{
+  0%{
+    color: yellow;
+  }
+  25%{
+    color: green;
+  }
+  50%{
+    color: blue;
+  }
+  75%{
+    color: crimson;
+  }
+  100%{
+    color: darkblue;
+  }
+}
+  @keyframes animasitombol{
+  0%{
+    background-color: darkblue;
+  }
+  25%{
+    background-color: yellow;
+  }
+  50%{
+    background-color: blue;
+  }
+  75%{
+    background-color: green;
+  }
+  100%{
+    background-color: red;
+  }
+}
+
+@keyframes animasigambar{
+  from{
+    background-color: aliceblue;
+    transform: translatex(0);
+  }
+  to{
+    background-color: green;
+    transform: translatex(50px)
+
+  }
+}
+
+
+    </style>
+  </head>
+  <body>
+    <main class="utama">
+      <header>
+        <nav>
+          <img class="logo" src="img/logo.png" alt="" width="80px" />
+          <a href="">About</a>
+          <a href="">Menu</a>
+          <a href="">Store</a>
+        </nav>
+      </header>
+      <main>
+        <section class="pos1">
+          <section class="judul">
+            <h1>Grind The Essentials</h1>
+            <p>
+              Dibuat dari biji kopi Indonesia pilihan untuk pengalaman minum
+              kopi terbaik setiap hari
+            </p>
+            <br />
+            <br /><br />
+            <label class="produk">Iced ButterScotch Sea Salt Latte</label>
+            <br />
+            <label class="promo"><del>Rp. 34.000</del></label>
+            <label class="harga">Rp. 10.000</label>
+            <br /><br />
+            <button>ORDER SEKARANG</button>
+          </section>
+          <section class="gambar"></section>
+        </section>
+      </main>
+      <footer>
+        <section>
+          <img src="img/logo.png" alt="" srcset="" width="150px" />
+        </section>
+        <section>
+          <p>
+            Thamrin Plaza. Jl. M.H. Thamrin Kav. 8-9 Lt. PH. Kebon Melati, Tanah
+            Abang, Jakarta Pusat
+          </p>
+        </section>
+        <section>
+          <p>
+            Directorate General of Consumer Protection and Trade Compliance,
+            Ministry of Trade of the Republic of Indonesia
+          </p>
+        </section>
+      </footer>
+    </main>
+  </body>
+</html>
